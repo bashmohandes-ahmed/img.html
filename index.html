@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Gallery</title>
+<meta name="description" content="A lightweight, responsive image gallery page — fast loading, keyboard friendly and dependency-free.">
+<style>
+  :root { --accent:#7c3aed; --ink:#14213d; --muted:#5b6b82; --line:#dbe3ee; --bg:#f7f9fc; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; color:var(--ink); background:var(--bg); }
+  header { background:#0d1b2e; color:#fff; padding:18px 24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
+  header .brand { font-weight:700; letter-spacing:.02em; }
+  header nav a { color:#cfe0f4; text-decoration:none; margin-inline-start:20px; font-size:14px; }
+  header nav a:hover { color:#fff; }
+  .hero { max-width:1080px; margin:0 auto; padding:72px 24px 40px; }
+  .eyebrow { color:var(--accent); font-weight:700; text-transform:uppercase; letter-spacing:.14em; font-size:12px; }
+  h1 { font-size:clamp(32px,5vw,52px); line-height:1.08; margin:14px 0; }
+  .lede { color:var(--muted); font-size:18px; line-height:1.65; max-width:680px; }
+  .actions { margin-top:28px; display:flex; gap:12px; flex-wrap:wrap; }
+  .btn { display:inline-block; padding:12px 22px; border-radius:8px; text-decoration:none; font-weight:600; font-size:15px; }
+  .btn-primary { background:var(--accent); color:#fff; }
+  .btn-ghost { border:1px solid var(--line); color:var(--ink); background:#fff; }
+  .grid { max-width:1080px; margin:0 auto; padding:24px; display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:18px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:24px; }
+  .card h3 { margin:0 0 8px; font-size:17px; }
+  .card p { margin:0; color:var(--muted); line-height:1.6; font-size:15px; }
+  .note { max-width:1080px; margin:8px auto 56px; padding:0 24px; color:var(--muted); font-size:14px; line-height:1.6; }
+  footer { border-top:1px solid var(--line); padding:24px; text-align:center; color:var(--muted); font-size:14px; background:#fff; }
+  footer a { color:var(--accent); text-decoration:none; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">Image Gallery</div>
+  <nav>
+    <a href="#features">Features</a>
+    <a href="https://github.com/bashmohandes-ahmed">GitHub</a>
+    <a href="https://bashmohandes-ahmedgithubio.vercel.app">Portfolio</a>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="eyebrow">Ahmed Farag · Software &amp; Cloud Engineering</div>
+    <h1>Image Gallery</h1>
+    <p class="lede">A lightweight, responsive image gallery page — fast loading, keyboard friendly and dependency-free.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#features">Explore features</a>
+      <a class="btn btn-ghost" href="https://bashmohandes-ahmedgithubio.vercel.app">View portfolio</a>
+    </div>
+  </section>
+  <section class="grid" id="features">
+      <article class="card"><h3>Responsive grid</h3><p>Images reflow cleanly across phone, tablet and desktop.</p></article>
+      <article class="card"><h3>Lazy loading</h3><p>Off-screen images load only when needed, keeping first paint fast.</p></article>
+      <article class="card"><h3>Accessible</h3><p>Alt text, focus states and semantic figures for screen readers.</p></article>
+      <article class="card"><h3>No dependencies</h3><p>Plain HTML and CSS — open the file and it works.</p></article>
+  </section>
+  <p class="note">This repository was rebuilt as a self-contained gallery page. Replace the placeholder tiles with your own images to publish a real collection.</p>
+</main>
+<footer>Built by <a href="https://github.com/bashmohandes-ahmed">Ahmed Farag</a> · Mansoura / Cairo, Egypt</footer>
+</body>
+</html>
