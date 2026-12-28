@@ -9,31 +9,32 @@
   :root { --accent:#7c3aed; --ink:#14213d; --muted:#5b6b82; --line:#dbe3ee; --bg:#f7f9fc; }
   * { box-sizing:border-box; }
   body { margin:0; font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; color:var(--ink); background:var(--bg); }
-  header { background:#0d1b2e; color:#fff; padding:18px 24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
+  header { background:#2c331f; color:#fdf6ec; padding:18px 24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
   header .brand { font-weight:700; letter-spacing:.02em; }
-  header nav a { color:#cfe0f4; text-decoration:none; margin-inline-start:20px; font-size:14px; }
-  header nav a:hover { color:#fff; }
+  header nav a { color:#e3e8cf; text-decoration:none; margin-inline-start:20px; font-size:14px; }
+  header nav a:hover { color:#fdf6ec; text-decoration:underline; }
   .hero { max-width:1080px; margin:0 auto; padding:72px 24px 40px; }
   .eyebrow { color:var(--accent); font-weight:700; text-transform:uppercase; letter-spacing:.14em; font-size:12px; }
   h1 { font-size:clamp(32px,5vw,52px); line-height:1.08; margin:14px 0; }
   .lede { color:var(--muted); font-size:18px; line-height:1.65; max-width:680px; }
   .actions { margin-top:28px; display:flex; gap:12px; flex-wrap:wrap; }
   .btn { display:inline-block; padding:12px 22px; border-radius:8px; text-decoration:none; font-weight:600; font-size:15px; }
-  .btn-primary { background:var(--accent); color:#fff; }
-  .btn-ghost { border:1px solid var(--line); color:var(--ink); background:#fff; }
+  .btn-primary { background:var(--accent); color:#fdf6ec; }
+  .btn-ghost { border:1px solid var(--line); color:var(--ink); background:#e9ecd8; }
   .grid { max-width:1080px; margin:0 auto; padding:24px; display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:18px; }
-  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:24px; }
+  .card { background:#f7f8ec; border:1px solid var(--line); border-radius:12px; padding:24px; }
   .card h3 { margin:0 0 8px; font-size:17px; }
   .card p { margin:0; color:var(--muted); line-height:1.6; font-size:15px; }
   .note { max-width:1080px; margin:8px auto 56px; padding:0 24px; color:var(--muted); font-size:14px; line-height:1.6; }
-  footer { border-top:1px solid var(--line); padding:24px; text-align:center; color:var(--muted); font-size:14px; background:#fff; }
+  footer { border-top:1px solid var(--line); padding:24px; text-align:center; color:var(--muted); font-size:14px; background:#e6ead2; }
   footer a { color:var(--accent); text-decoration:none; }
+  a:focus-visible { outline:3px solid var(--accent); outline-offset:3px; border-radius:4px; }
 </style>
 </head>
 <body>
 <header>
   <div class="brand">Image Gallery</div>
-  <nav>
+  <nav aria-label="Primary">
     <a href="#features">Features</a>
     <a href="https://github.com/bashmohandes-ahmed">GitHub</a>
     <a href="https://bashmohandes-ahmedgithubio.vercel.app">Portfolio</a>
